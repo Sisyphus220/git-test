@@ -6,6 +6,6 @@
 
 ## 实践记录
 
-这是第一次通过 add → commit → push 流程更新的内容。
+这是第一次通过 add → commit → push 流程更新的内容。  
 当前分支：main。
 
